@@ -28,7 +28,7 @@
             logoTitle: 'T1财经 香港开户指南',
             heading: '香港开户指南|精选海外券商与香港数字银行开户福利',
             subtitle: '汇集香港、澳门银行与数字银行及券商开户渠道、专属邀请码与开户返现奖励办理与激活教程。<span class="highlight">注意！入金前先检查邀请码！</span>更新日期：',
-            updateDate: '2026-09-16'   // 页面加载后会自动刷新为当天日期
+            updateDate: '2026-11-19'   // 页面加载后会自动刷新为当天日期
         },
 
         /* ---------- 下载按钮 ---------- */
@@ -67,8 +67,8 @@
             inviteCode: 'LN7258',
             download: {
                 text: '开户指南',
-                file: './众安银行开户填邀请码返 350HKD共赚 1400+HKD 活动持续至10月28日.md',
-                fileName: '众安银行开户填邀请码返 350HKD共赚 1400+HKD 活动持续至10月28日.md'
+                file: './众安银行pic.md',
+                fileName: '众安银行Kirinchew'
             },
             register: {
                 text: '专属链接开户→',
