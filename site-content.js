@@ -66,13 +66,13 @@
             ],
             inviteCode: 'LN7258',
             download: {
-                text: '开户指南',
-                file: './众安银行pic.md',
+                text: '下载软件',
+                file: 'https://cdn.zaticdn.com/bank/app/android.apk',
                 fileName: '众安银行Kirinchew'
             },
             register: {
-                text: '专属链接开户→',
-                url: 'https://l.za.group/GAV7o',
+                text: '⏬开户指南',
+                url: './众安银行开户返350HKD指南.md',
                 background: '#26a69a'
             }
 
@@ -143,6 +143,11 @@
                 text: '专属链接开户➡️',
                 url: 'https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202610280001',
                 background: '#ff0000'
+            },
+            download: {
+                text: '下载软件',
+                file: 'https://www.pingandb.com/asset/sdk/PingAnDB_sme_1056_android_prod.apk',
+                fileName: '平安数字银行.apk'
             }
         },
         {
@@ -291,6 +296,40 @@
             }
         },
         {
+            name: '恒生银行(香港)',
+            borderColor: '#0da428',
+            tags: [
+                { text: '港股0手续费', background: '#f9fbe7', color: '#827717' },
+                { text: '券商', background: '#ffebee', color: '#c62828' }
+            ],
+            sections: [
+                {
+                    title: '✨ 核心优势：',
+                    items: [
+                        '<span class="highlight">恒生银行是香港本地大型实体银行</span>',
+                        '有实体银行卡 支持海外免费提现 共享汇丰网络'
+                    ]
+                },
+                {
+                    title: '🎁 开户福利：',
+                    items: [
+                        '1w港币开户后维持4个月：<span class="highlight">返100RMB</span>',                      
+                    ]
+                }
+            ],
+            inviteCode: 'FTTJVK',
+            // register: {
+            //     text: '',
+            //     url: 'https://www.fsmglobal.hk/account-opening',
+            //     background: '#26e41f'
+            // },
+            // download: {
+            //     text: '开户指南',
+            //     file: './内地可开复星证券开户返350HKD.md',
+            //     fileName: '内地可开复星证券开户返350HKD.md'
+            // }
+        },
+        {
             name: 'FSM丰盈全球(香港)',
             borderColor: '#be3c25',
             tags: [
@@ -356,18 +395,18 @@
         /* ---------- 右下角悬浮链接 ---------- */
         floatingLinks: [
             {
-                text: '香港电话卡hahaSIM',
+                text: 'hahaSIM',
                 icon: '➡️',
                 href: './hahasim.html',
                 className: 'hahasim',
-                ariaLabel: '香港电话卡hahaSIM 激活教程'
+                ariaLabel: 'hahaSIM 激活教程'
             },
             {
-                text: '香港电话卡CSL',
+                text: 'CSL',
                 icon: '➡️',
                 href: './cslsim.html',
                 className: 'csl',
-                ariaLabel: '香港电话卡CSL 激活教程'
+                ariaLabel: 'CSL 激活教程'
             }
         ]
     };

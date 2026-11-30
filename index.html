@@ -727,7 +727,7 @@
         <div class="top-actions">
             <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换黑暗模式">🌙 深色模式</button>
            
-            <button class="float-toggle" id="floatToggle" type="button" aria-label="切换悬浮窗显示">👁 悬浮窗</button>
+            <button class="float-toggle" id="floatToggle" type="button" aria-label="切换悬浮窗显示">👁 流量卡</button>
            
         </div>
         <header id="siteHeader"></header>
@@ -781,7 +781,7 @@
 
             function applyFloatingState(enabled) {
                 stack.classList.toggle('is-hidden', !enabled);
-                btn.innerHTML = enabled ? '👁 悬浮窗' : '🙈 悬浮窗';
+                btn.innerHTML = enabled ? '👁 流量卡' : '🙈 流量卡';
                 btn.classList.toggle('off', !enabled);
                 btn.setAttribute('aria-label', enabled ? '关闭悬浮窗' : '开启悬浮窗');
                 localStorage.setItem('floatingEnabled', enabled ? '1' : '0');
