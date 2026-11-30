@@ -299,8 +299,8 @@
             name: '恒生银行(香港)',
             borderColor: '#0da428',
             tags: [
-                { text: '港股0手续费', background: '#f9fbe7', color: '#827717' },
-                { text: '券商', background: '#ffebee', color: '#c62828' }
+                { text: '实体传统银行', background: '#f9fbe7', color: '#827717' },
+                { text: '银行', background: '#ffebee', color: '#db223e' }
             ],
             sections: [
                 {
@@ -323,6 +323,42 @@
             //     url: 'https://www.fsmglobal.hk/account-opening',
             //     background: '#26e41f'
             // },
+            // download: {
+            //     text: '开户指南',
+            //     file: './内地可开复星证券开户返350HKD.md',
+            //     fileName: '内地可开复星证券开户返350HKD.md'
+            // }
+        },
+        {
+            name: '熊猫速汇 (PandaRemit)',
+            borderColor: '#058f15',
+            tags: [
+                { text: '安全汇款', background: '#f9fbe7', color: '#827717' },
+                { text: '汇款', background: '#ffebee', color: '#c62828' }
+            ],
+            sections: [
+                {
+                    title: '✨ 核心优势：',
+                    items: [
+                        '首次汇款<span class="highlight">0手续费</span>',
+                        '换汇汇率较好，方便港币回内地',
+                        '新用户享受钻石汇率'
+                    ]
+                },
+                {
+                    title: '🎁 新户福利：',
+                    items: [
+                        '累计汇款15,000港币：<span class="highlight">返30RMB</span>',                                         
+                    ]
+                }
+            ],
+            // inviteCode: 'BOBPNQ',
+            register: {
+                text: '专属链接开户→',
+                url: 'https://p.pandaremit.com/h5ditui/launchIndex?invtCode=77934929&area=HKG&type=ditui',
+                background: '#48bd31'
+            }
+            ,
             // download: {
             //     text: '开户指南',
             //     file: './内地可开复星证券开户返350HKD.md',
