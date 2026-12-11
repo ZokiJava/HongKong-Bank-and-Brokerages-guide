@@ -72,7 +72,7 @@
             },
             register: {
                 text: '⏬开户指南',
-                url: './众安银行开户返 550HKD共赚 1400+HKD 活动持续至1月13日.md',
+                url: './众安银行开户返550HKD共赚1400+HKD活动持续至1月13日.md',
                 background: '#26a69a'
             }
 
@@ -227,7 +227,7 @@
             name: '腾达证券 (GigaMoney)',
             borderColor: '#ffa600',
             tags: [
-                { text: '十月限时活动！ | 内地IP可开', background: '#f3e5f5', color: '#6a1b9a' },
+                { text: '限时活动！ | 内地IP可开', background: '#f3e5f5', color: '#6a1b9a' },
                 { text: '券商', background: '#ffebee', color: '#c62828' }
             ],
             sections: [
@@ -242,8 +242,8 @@
                 {
                     title: '🎁 开户福利（总计最高 960 HKD）：',
                     items: [
-                        '首次入金 ≥ 1万HKD 并留存对应天数：<span class="highlight">返 600 HKD</span>',
-                        '首次入金 ≥ 2万HKD 并留存对应天数：<span class="highlight">返 320 HKD</span>',
+                        '首次入金 ≥ 1万HKD 并留存30天：<span class="highlight">返400R</span>',
+                        '首次入金 ≥ 2万HKD 并留存90天：<span class="highlight">返1股ANT.US</span>',
                     ]
                 }
             ],
