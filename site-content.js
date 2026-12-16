@@ -296,40 +296,6 @@
             }
         },
         {
-            name: '恒生银行(香港)',
-            borderColor: '#0da428',
-            tags: [
-                { text: '实体传统银行', background: '#f9fbe7', color: '#827717' },
-                { text: '银行', background: '#ffebee', color: '#db223e' }
-            ],
-            sections: [
-                {
-                    title: '✨ 核心优势：',
-                    items: [
-                        '<span class="highlight">恒生银行是香港本地大型实体银行</span>',
-                        '有实体银行卡 支持海外免费提现 共享汇丰网络'
-                    ]
-                },
-                {
-                    title: '🎁 开户福利：',
-                    items: [
-                        '1w港币开户后维持4个月：<span class="highlight">返100RMB</span>',                      
-                    ]
-                }
-            ],
-            inviteCode: 'FTTJVK',
-            // register: {
-            //     text: '',
-            //     url: 'https://www.fsmglobal.hk/account-opening',
-            //     background: '#26e41f'
-            // },
-            // download: {
-            //     text: '开户指南',
-            //     file: './内地可开复星证券开户返350HKD.md',
-            //     fileName: '内地可开复星证券开户返350HKD.md'
-            // }
-        },
-        {
             name: '熊猫速汇 (PandaRemit)',
             borderColor: '#058f15',
             tags: [
@@ -341,7 +307,7 @@
                     title: '✨ 核心优势：',
                     items: [
                         '首次汇款<span class="highlight">0手续费</span>',
-                        '换汇汇率较好，方便港币回内地',
+                        '换汇汇率超好，方便资金回内地',
                         '新用户享受钻石汇率'
                     ]
                 },
@@ -365,6 +331,65 @@
             //     fileName: '内地可开复星证券开户返350HKD.md'
             // }
         },
+        {
+            name: '汇丰银行(HSBC香港)',
+            borderColor: '#c81139',
+            tags: [
+                { text: '实体传统银行', background: '#f9fbe7', color: '#827717' },
+                { text: '银行', background: '#ffebee', color: '#db223e' }
+            ],
+            sections: [
+                {
+                    title: '✨ 核心优势：',
+                    items: [
+                        '<span class="highlight">汇丰银行是香港本地大型实体银行</span>',
+                        '有实体银行卡 海外免费提现'
+                    ]
+                },
+                {
+                    title: '🎁 开户福利：',
+                    items: [
+                        '开户后3w港币维持6个月：<span class="highlight">返200HKD</span>',                      
+                    ]
+                }
+            ],
+            inviteCode: 'VEXWQN',
+        },
+        {
+            name: '恒生银行(香港)',
+            borderColor: '#0da428',
+            tags: [
+                { text: '实体传统银行', background: '#f9fbe7', color: '#827717' },
+                { text: '银行', background: '#ffebee', color: '#db223e' }
+            ],
+            sections: [
+                {
+                    title: '✨ 核心优势：',
+                    items: [
+                        '<span class="highlight">恒生银行是香港本地大型实体银行</span>',
+                        '有实体银行卡 支持海外免费提现 共享汇丰网络'
+                    ]
+                },
+                {
+                    title: '🎁 开户福利：',
+                    items: [
+                        '开户后1w港币维持4个月：<span class="highlight">返100HKD</span>',                      
+                    ]
+                }
+            ],
+            inviteCode: 'FTTJVK',
+            // register: {
+            //     text: '',
+            //     url: 'https://www.fsmglobal.hk/account-opening',
+            //     background: '#26e41f'
+            // },
+            // download: {
+            //     text: '开户指南',
+            //     file: './内地可开复星证券开户返350HKD.md',
+            //     fileName: '内地可开复星证券开户返350HKD.md'
+            // }
+        },
+        
         {
             name: 'FSM丰盈全球(香港)',
             borderColor: '#be3c25',
