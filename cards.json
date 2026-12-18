@@ -1,0 +1,365 @@
+[
+  {
+    "name": "众安银行 (ZA Bank)",
+    "borderColor": "#26a69a",
+    "tags": [
+      { "text": "香港数字银行 | 必开推荐", "background": "#e0f2f1", "color": "#00695c" },
+      { "text": "银行", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "赴港必开的银行之一",
+          "门槛极低，活动及奖励多"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "持有1,000HKD总结余过夜：<span class=\"highlight\">返 350 HKD</span>",
+          "持有10,000HKD股票过夜：<span class=\"highlight\">额外返 200 HKD</span>",
+          "填邀请码可额外获 <span class=\"highlight\">30刀 + 1000HKD</span> 奖励"
+        ]
+      }
+    ],
+    "inviteCode": "LN7258",
+    "download": {
+      "text": "下载软件",
+      "file": "https://cdn.zaticdn.com/bank/app/android.apk",
+      "fileName": "众安银行Kirinchew"
+    },
+    "register": {
+      "text": "⏬开户指南",
+      "url": "./众安银行开户返550HKD共赚1400+HKD活动持续至1月13日.md",
+      "background": "#26a69a"
+    }
+  },
+  {
+    "name": "澳门蚂蚁银行 (Macau)",
+    "borderColor": "#1677ff",
+    "tags": [
+      { "text": "澳门数字银行 | 必开推荐", "background": "#e8f0fe", "color": "#1a56db" },
+      { "text": "银行", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "澳门数字银行，来澳必开，门槛低",
+          "支持<span class=\"highlight\">众安入金</span>，可领阿里巴巴、小米股票奖励",
+          "可以开通澳门版支付宝"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "使用邀请码注册，开户后当月内首次入金 ≥ 3,000港币：<span class=\"highlight\">可返 400 HKD</span>",
+          "开户入金完成可领 <span class=\"highlight\">90元现金券 + 2股阿里巴巴，入金持有30天再领 2股小米</span>"
+        ]
+      }
+    ],
+    "inviteCode": "LPBHNX8S",
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://render.alipay.com/p/c/180020570000149153/index.html?invite-code=LPBHNX8S&utm_source=antbank_app_share",
+      "background": "#1677ff"
+    },
+    "download": {
+      "text": "开户指南",
+      "file": "./澳门蚂蚁银行开户薅800HKD指南.md",
+      "fileName": "澳门蚂蚁银行开户薅800HKD指南.md"
+    }
+  },
+  {
+    "name": "平安数字银行 (PAOB)",
+    "borderColor": "#ff0000",
+    "tags": [
+      { "text": "零门槛 | 高额券包", "background": "#fff3e0", "color": "#ef6c00" },
+      { "text": "银行", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "<span class=\"highlight\">完全0门槛</span>",
+          "注册即送"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "通过邀请码注册即可：<span class=\"highlight\">返 250 HKD</span>",
+          "入金两万港币额外返200HKD",
+          "可以领年化20%定存卷"
+        ]
+      }
+    ],
+    "inviteCode": "M4HIX6",
+    "register": {
+      "text": "专属链接开户➡️",
+      "url": "https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202610280001",
+      "background": "#ff0000"
+    },
+    "download": {
+      "text": "下载软件",
+      "file": "https://www.pingandb.com/asset/sdk/PingAnDB_sme_1056_android_prod.apk",
+      "fileName": "平安数字银行.apk"
+    }
+  },
+  {
+    "name": "盈立证券香港",
+    "borderColor": "#dbf420",
+    "tags": [
+      { "text": "大券商 | 港美股IPO", "background": "#ffebee", "color": "#c62828" },
+      { "text": "券商", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "大型券商，支持免费港美股IPO",
+          "平台费较低"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "首次入金 ≥ 10000HKD：<span class=\"highlight\">可返 300HKD</span>",
+          "<span class=\"highlight\">平台额外返300HKD+30U</span>"
+        ]
+      }
+    ],
+    "inviteCode": "vf5xv",
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://hk.usmartbroker.com/u/1-0200A0xa2w",
+      "background": "#ff7043"
+    },
+    "download": {
+      "text": "开户指南",
+      "file": "./盈立证券开户返300HKD.md",
+      "fileName": "盈立证券开户返300HKD.md"
+    }
+  },
+  {
+    "name": "盈立证券新加坡",
+    "borderColor": "#ff7043",
+    "tags": [
+      { "text": "大券商 | 港美日新英股", "background": "#ffebee", "color": "#c62828" },
+      { "text": "券商", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "大型券商，支持交易港、美、日、新、英等市场股票",
+          "无 CSR 要求，使用香港汇丰可免费入金出金",
+          "支持美股打新"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "首次入金 ≥ 16000HKD：<span class=\"highlight\">可返 300 RMB</span>",
+          "免费领取 0.02股$特斯拉及36刀券包等奖励"
+        ]
+      }
+    ],
+    "inviteCode": "960j",
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://m.usmartsg66.com/promo/overseas/bonus.html?ICode=960j&langType=1&Id=",
+      "background": "#ff7043"
+    },
+    "download": {
+      "text": "开户指南",
+      "file": "./盈立证券开户返300HKD.md",
+      "fileName": "盈立证券开户返300HKD.md"
+    }
+  },
+  {
+    "name": "腾达证券 (GigaMoney)",
+    "borderColor": "#ffa600",
+    "tags": [
+      { "text": "限时活动！ | 内地IP可开", "background": "#f3e5f5", "color": "#6a1b9a" },
+      { "text": "券商", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "香港证监会（SFC）持牌机构",
+          "无需赴港，<span class=\"highlight\">内地 IP 环境可直接开户、入金、交易</span>"
+        ]
+      },
+      {
+        "title": "🎁 开户福利（总计最高 960 HKD）：",
+        "items": [
+          "首次入金 ≥ 1万HKD 并留存30天：<span class=\"highlight\">返400R</span>",
+          "首次入金 ≥ 2万HKD 并留存90天：<span class=\"highlight\">返1股ANT.US</span>"
+        ]
+      }
+    ],
+    "inviteCode": "XD7NRTBL",
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://gigamoney.app.wbrks.com/session/login?app_id=winner&org_id=1&account_channel=hk_winner&channel=kol&invite-code=XD7NRTBL",
+      "background": "#8e24aa"
+    },
+    "download": {
+      "text": "开户指南",
+      "file": "./腾达证券指南.md",
+      "fileName": "腾达证券指南.md"
+    }
+  },
+  {
+    "name": "复星证券（星财富）",
+    "borderColor": "#c0ca33",
+    "tags": [
+      { "text": "港股打新 | 优汇率", "background": "#f9fbe7", "color": "#827717" },
+      { "text": "券商", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "支持港股 IPO 免费打新",
+          "换汇汇率极好，方便换成RMB出金"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "首次入金 ≥ 10,000港币且维持三十天：<span class=\"highlight\">可返 400 HKD</span>",
+          "完成入金<span class=\"highlight\">可享受一世免佣与实时行情</span>",
+          "返现福利无需交易，港卡出金免费"
+        ]
+      }
+    ],
+    "inviteCode": "UBETQ9",
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://h5.fotechwealth.com/pages/startAccount.html?channel=030006&aeCode=B2&invitationCode=UBETQ9&langType=zhCn",
+      "background": "#c0ca33"
+    },
+    "download": {
+      "text": "开户指南",
+      "file": "./内地可开复星证券开户返350HKD.md",
+      "fileName": "内地可开复星证券开户返350HKD.md"
+    }
+  },
+  {
+    "name": "熊猫速汇 (PandaRemit)",
+    "borderColor": "#058f15",
+    "tags": [
+      { "text": "安全汇款", "background": "#f9fbe7", "color": "#827717" },
+      { "text": "汇款", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "首次汇款<span class=\"highlight\">0手续费</span>",
+          "换汇汇率超好，方便资金回内地",
+          "新用户享受钻石汇率"
+        ]
+      },
+      {
+        "title": "🎁 新户福利：",
+        "items": [
+          "累计汇款15,000港币：<span class=\"highlight\">返30RMB</span>"
+        ]
+      }
+    ],
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://p.pandaremit.com/h5ditui/launchIndex?invtCode=77934929&area=HKG&type=ditui",
+      "background": "#48bd31"
+    }
+  },
+  {
+    "name": "汇丰银行(HSBC香港)",
+    "borderColor": "#c81139",
+    "tags": [
+      { "text": "实体传统银行", "background": "#f9fbe7", "color": "#827717" },
+      { "text": "银行", "background": "#ffebee", "color": "#db223e" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "<span class=\"highlight\">汇丰银行是香港本地大型实体银行</span>",
+          "有实体银行卡 海外免费提现"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "开户后3w港币维持6个月：<span class=\"highlight\">返200HKD</span>"
+        ]
+      }
+    ],
+    "inviteCode": "VEXWQN"
+  },
+  {
+    "name": "恒生银行(香港)",
+    "borderColor": "#0da428",
+    "tags": [
+      { "text": "实体传统银行", "background": "#f9fbe7", "color": "#827717" },
+      { "text": "银行", "background": "#ffebee", "color": "#db223e" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "<span class=\"highlight\">恒生银行是香港本地大型实体银行</span>",
+          "有实体银行卡 支持海外免费提现 共享汇丰网络"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "开户后1w港币维持4个月：<span class=\"highlight\">返100HKD</span>"
+        ]
+      }
+    ],
+    "inviteCode": "FTTJVK"
+  },
+  {
+    "name": "FSM丰盈全球(香港)",
+    "borderColor": "#be3c25",
+    "tags": [
+      { "text": "港股0手续费", "background": "#f9fbe7", "color": "#827717" },
+      { "text": "券商", "background": "#ffebee", "color": "#c62828" }
+    ],
+    "sections": [
+      {
+        "title": "✨ 核心优势：",
+        "items": [
+          "<span class=\"highlight\">港股交易0平台费0手续费</span>",
+          "换汇汇率较好，方便换成USD"
+        ]
+      },
+      {
+        "title": "🎁 开户福利：",
+        "items": [
+          "1个月基金免认购费",
+          "2个月美股免佣",
+          "3个月国债免认购费"
+        ]
+      }
+    ],
+    "inviteCode": "BOBPNQ",
+    "register": {
+      "text": "专属链接开户→",
+      "url": "https://www.fsmglobal.hk/account-opening",
+      "background": "#e04432"
+    },
+    "download": {
+      "text": "开户指南",
+      "file": "./内地可开复星证券开户返350HKD.md",
+      "fileName": "内地可开复星证券开户返350HKD.md"
+    }
+  }
+]
