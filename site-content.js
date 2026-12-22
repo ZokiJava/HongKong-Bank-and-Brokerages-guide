@@ -22,7 +22,7 @@
     window.SITE_CONTENT = {
         /* ---------- 页头 ---------- */
         header: {
-            homeUrl: 'https://t1.bbroot.com',
+            homeUrl: 'https://KirinBonus.com',
             logo: 'assets/ICON.jpg',
             logoAlt: '香港开户指南 - T1财经',
             logoTitle: 'T1财经 香港开户指南',

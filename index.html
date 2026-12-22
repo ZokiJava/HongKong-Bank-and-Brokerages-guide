@@ -9,25 +9,25 @@
     <meta name="keywords" content="香港开户,香港银行开户,香港数字银行开户,香港券商开户,香港开户指南,香港电话卡,香港sim卡,众安银行,ZA Bank,平安数字银行,盈立证券,复星证券,澳门蚂蚁银行,蚂蚁银行澳门,澳门银行开户,澳门开户,邀请码,hahaSIM,CSL储值卡">
     <meta name="robots" content="index, follow">
     <meta name="author" content="T1财经">
-    <link rel="canonical" href="https://t1.bbroot.com/">
+    <link rel="canonical" href="https://KirinBonus.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="T1财经">
     <meta property="og:title" content="香港开户指南 - 香港银行·数字银行·券商开户福利与邀请码">
     <meta property="og:description" content="香港银行开户、数字银行、券商开户指南与邀请码福利汇总，附香港电话卡hahaSIM、CSL激活教程。赴港开户必看！">
-    <meta property="og:url" content="https://t1.bbroot.com/">
-    <meta property="og:image" content="https://t1.bbroot.com/assets/ICON.jpg">
+    <meta property="og:url" content="https://KirinBonus.com/">
+    <meta property="og:image" content="https://KirinBonus.com/assets/ICON.jpg">
     <meta property="og:locale" content="zh_CN">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="香港开户指南 - 香港银行·数字银行·券商开户福利">
     <meta name="twitter:description" content="香港银行开户、数字银行与券商开户邀请码福利汇总，附香港电话卡hahaSIM、CSL激活教程。">
-    <meta name="twitter:image" content="https://t1.bbroot.com/assets/ICON.jpg">
+    <meta name="twitter:image" content="https://KirinBonus.com/assets/ICON.jpg">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "T1财经 香港开户指南",
         "alternateName": ["香港开户", "香港电话卡"],
-        "url": "https://t1.bbroot.com/",
+        "url": "https://KirinBonus.com/",
         "description": "香港开户指南：香港银行、数字银行与券商开户教程及邀请码福利，附香港电话卡 hahaSIM、CSL 激活教程。",
         "inLanguage": "zh-CN",
         "publisher": {
@@ -35,7 +35,7 @@
             "name": "T1财经",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://t1.bbroot.com/assets/ICON.jpg"
+                "url": "https://KirinBonus.com/assets/ICON.jpg"
             }
         }
     }
@@ -80,10 +80,10 @@
         "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "盈立证券新加坡开户", "url": "https://m.usmartsg66.com/promo/overseas/bonus-dec.html?ICode=960j&langType=1&Id=" },
             { "@type": "ListItem", "position": 2, "name": "复星证券开户", "url": "https://h5.fotechwealth.com/pages/startAccount.html?channel=040003&aeCode=B2&invitationCode=UBETQ9&langType=zhCn" },
-            { "@type": "ListItem", "position": 3, "name": "众安银行ZA Bank香港开户", "url": "https://t1.bbroot.com/" },
-            { "@type": "ListItem", "position": 4, "name": "平安数字银行开户", "url": "https://t1.bbroot.com/" },
-            { "@type": "ListItem", "position": 5, "name": "香港电话卡hahaSIM激活教程", "url": "https://t1.bbroot.com/hahasim.html" },
-            { "@type": "ListItem", "position": 6, "name": "香港电话卡CSL储值卡激活教程", "url": "https://t1.bbroot.com/cslsim.html" },
+            { "@type": "ListItem", "position": 3, "name": "众安银行ZA Bank香港开户", "url": "https://KirinBonus.com/" },
+            { "@type": "ListItem", "position": 4, "name": "平安数字银行开户", "url": "https://KirinBonus.com/" },
+            { "@type": "ListItem", "position": 5, "name": "香港电话卡hahaSIM激活教程", "url": "https://KirinBonus.com/hahasim.html" },
+            { "@type": "ListItem", "position": 6, "name": "香港电话卡CSL储值卡激活教程", "url": "https://KirinBonus.com/cslsim.html" },
             { "@type": "ListItem", "position": 7, "name": "澳门蚂蚁银行开户", "url": "https://render.alipay.com/p/c/180020570000149153/index.html?invite-code=LPBHNX8S&utm_source=antbank_app_share" }
         ]
     }
@@ -739,11 +739,11 @@
 
     <div class="floating-stack" id="floatingStack"></div>
 
-    <!-- 11月返利详情 大图弹窗 -->
+    <!-- 本月返利详情 大图弹窗（打开与下载时自动通过 Canvas 叠加水印） -->
     <div class="rebate-overlay" id="rebateOverlay" aria-hidden="true">
         <div class="rebate-modal">
-            <img src="./assets/12月返利详情rmb横版.jpg" alt="本月活动一图流" />
-            <a class="rebate-download" onclick="forceDownload('./assets/12月返利详情rmb横版.jpg', '12月返利详情rmb横版.jpg', this)">⬇ 下载图片</a>
+            <img id="rebatePreviewImg" src="./assets/最新返利活动.png" alt="本月活动一图流" />
+            <a class="rebate-download" onclick="downloadWatermarkedImage('./assets/最新返利活动.png', '最新返利活动.png', this)">⬇ 下载图片</a>
 
             <button type="button" class="rebate-close" onclick="hideRebateImage()" aria-label="关闭">&times;</button>
         </div>
@@ -954,9 +954,131 @@
             target.insertAdjacentElement('afterend', btn);
         }
 
+        // 前端自动水印配置（打开弹窗预览与点击下载时自动叠加，无需提前跑脚本）
+        const WATERMARK_CONFIG = {
+            text: 'KirinBonus.com',
+            opacity: 0.12,
+            angle: -22,
+            color: '#334155'
+        };
+        const watermarkCache = new Map();
+
+        function renderWatermarkedBlob(src, options) {
+            const opts = Object.assign({}, WATERMARK_CONFIG, options || {});
+            const cacheKey = [src, opts.text, opts.opacity, opts.angle, opts.color].join('|');
+            if (watermarkCache.has(cacheKey)) {
+                return watermarkCache.get(cacheKey);
+            }
+
+            const promise = new Promise((resolve, reject) => {
+                const img = new Image();
+                img.onload = function () {
+                    try {
+                        const width = img.naturalWidth || img.width;
+                        const height = img.naturalHeight || img.height;
+                        const canvas = document.createElement('canvas');
+                        canvas.width = width;
+                        canvas.height = height;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, width, height);
+
+                        const diag = Math.hypot(width, height);
+                        const fontSize = Math.max(18, Math.round(diag * 0.015));
+                        ctx.font = `700 ${fontSize}px "Segoe UI", "Helvetica Neue", Arial, sans-serif`;
+                        ctx.fillStyle = opts.color;
+                        ctx.globalAlpha = opts.opacity;
+                        ctx.textAlign = 'center';
+                        ctx.textBaseline = 'middle';
+
+                        const textWidth = ctx.measureText(opts.text).width;
+                        const rad = (opts.angle * Math.PI) / 180;
+                        const rotatedW = Math.abs(textWidth * Math.cos(rad)) + Math.abs(fontSize * Math.sin(rad));
+                        const rotatedH = Math.abs(textWidth * Math.sin(rad)) + Math.abs(fontSize * Math.cos(rad));
+                        const stepX = Math.max(Math.round(rotatedW + fontSize * 3.0), Math.round(width / 4.2));
+                        const stepY = Math.max(Math.round(rotatedH + fontSize * 2.2), Math.round(height / 4.0));
+
+                        let row = 0;
+                        for (let y = -stepY / 2; y < height + stepY; y += stepY) {
+                            const offsetX = row % 2 === 1 ? stepX / 2 : 0;
+                            for (let x = -stepX / 2 + offsetX; x < width + stepX; x += stepX) {
+                                ctx.save();
+                                ctx.translate(x, y);
+                                ctx.rotate(rad);
+                                ctx.fillText(opts.text, 0, 0);
+                                ctx.restore();
+                            }
+                            row++;
+                        }
+
+                        canvas.toBlob(function (blob) {
+                            if (blob) {
+                                resolve({ blob, url: window.URL.createObjectURL(blob) });
+                            } else {
+                                reject(new Error('生成水印图片失败'));
+                            }
+                        }, 'image/png');
+                    } catch (err) {
+                        reject(err);
+                    }
+                };
+                img.onerror = function () {
+                    reject(new Error('图片加载失败: ' + src));
+                };
+                img.src = src;
+            });
+
+            watermarkCache.set(cacheKey, promise);
+            promise.catch(() => watermarkCache.delete(cacheKey));
+            return promise;
+        }
+
+        function applyWatermarkToPreview() {
+            const imgEl = document.getElementById('rebatePreviewImg');
+            if (!imgEl || imgEl.dataset.watermarked === '1') return;
+            const rawSrc = imgEl.getAttribute('src');
+            if (!rawSrc) return;
+            renderWatermarkedBlob(rawSrc)
+                .then(result => {
+                    imgEl.src = result.url;
+                    imgEl.dataset.watermarked = '1';
+                })
+                .catch(() => {
+                    // 本地 file:// 打开时 Canvas 可能受同源策略限制，保持原图显示
+                });
+        }
+
+        function downloadWatermarkedImage(url, fileName, btn) {
+            const target = btn || document.querySelector('.rebate-download');
+            if (!target) return;
+            const originalHTML = target.innerHTML;
+            target.innerHTML = '处理中...';
+            target.style.pointerEvents = 'none';
+
+            renderWatermarkedBlob(url)
+                .then(result => {
+                    const a = document.createElement('a');
+                    a.style.display = 'none';
+                    a.href = result.url;
+                    a.download = fileName;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                })
+                .catch(() => {
+                    forceDownload(url, fileName, target);
+                })
+                .finally(() => {
+                    target.innerHTML = originalHTML;
+                    target.style.pointerEvents = 'auto';
+                });
+        }
+
         function showRebateImage() {
             var overlay = document.getElementById('rebateOverlay');
-            if (overlay) overlay.classList.add('show');
+            if (overlay) {
+                overlay.classList.add('show');
+                applyWatermarkToPreview();
+            }
         }
 
         function hideRebateImage() {
