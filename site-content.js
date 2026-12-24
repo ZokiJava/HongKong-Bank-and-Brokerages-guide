@@ -22,13 +22,13 @@
     window.SITE_CONTENT = {
         /* ---------- 页头 ---------- */
         header: {
-            homeUrl: 'https://KirinBonus.com',
+            homeUrl: 'https://kirinbonus.com/',
             logo: 'assets/ICON.jpg',
-            logoAlt: '香港开户指南 - T1财经',
-            logoTitle: 'T1财经 香港开户指南',
-            heading: '香港开户指南|精选海外券商与香港数字银行开户福利',
+            logoAlt: 'KirinBonus.com 香港开户指南',
+            logoTitle: 'KirinBonus.com 香港与海外银行券商开户指南',
+            heading: 'KirinBonus.com 香港开户指南 | 精选海外券商与香港数字银行开户福利',
             subtitle: '汇集香港、澳门银行与数字银行及券商开户渠道、专属邀请码与开户返现奖励办理与激活教程。<span class="highlight">注意！入金前先检查邀请码！</span>更新日期：',
-            updateDate: '2026-11-19'   // 页面加载后会自动刷新为当天日期
+            updateDate: '2026-12-24'   // 页面加载后会自动刷新为当天日期
         },
 
         /* ---------- 下载按钮 ---------- */
@@ -198,7 +198,7 @@
                     title: '✨ 核心优势：',
                     items: [
                         '大型券商，支持交易港、美、日、新、英等市场股票',
-                        '无 CSR 要求，使用香港汇丰可免费入金出金',
+                        '无 CRS 要求，使用香港汇丰可免费入金出金',
                         '支持美股打新'
                     ]
                 },
@@ -547,7 +547,7 @@
             });
 
             if (card.inviteCode) {
-                html += '<div class="section-title">🔑 专属邀请码：</div>' +
+                html += '<div class="section-title invite-title">🔑 专属邀请码：</div>' +
                     '<div class="code-row">' +
                     '<div class="code-box" data-code="' + card.inviteCode + '">' + card.inviteCode + '</div>' +
                     '<button class="copy-btn" type="button" data-code="' + card.inviteCode + '">复制</button>' +
@@ -555,7 +555,7 @@
             }
 
             if (card.register) {
-                html += '<a href="' + card.register.url + '" target="_blank" class="btn" style="background:' + card.register.background + ';">' + card.register.text + '</a>';
+                html += '<a href="' + card.register.url + '" target="_blank" rel="noopener noreferrer" class="btn" style="background:' + card.register.background + ';">' + card.register.text + '</a>';
             }
 
             html += '</div>';
@@ -576,7 +576,7 @@
                 html += '<button type="button" onclick="copyWeChat(this)" class="contact-btn wechat">' +
                     btn.icon + '<span>' + btn.label + '</span></button>';
             } else {
-                html += '<a href="' + btn.url + '" target="_blank" class="contact-btn">' +
+                html += '<a href="' + btn.url + '" target="_blank" rel="noopener noreferrer" class="contact-btn">' +
                     btn.icon + btn.label + '</a>';
             }
         });

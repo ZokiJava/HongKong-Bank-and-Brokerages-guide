@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /scripts/
 
-Sitemap: https://t1.bbroot.com/sitemap.xml
+Sitemap: https://kirinbonus.com/sitemap.xml
