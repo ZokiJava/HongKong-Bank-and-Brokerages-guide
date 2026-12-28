@@ -31,6 +31,7 @@
 ```text
 bankguide/
 ├── index.html                    # 首页（含 SEO Meta、JSON-LD、预渲染静态内容、弹窗自动水印）
+├── index.css                     # 首页样式表（自 index.html 提取，便于维护与缓存）
 ├── hahasim.html                  # 香港电话卡 hahaSIM 激活与保号教程
 ├── cslsim.html                   # 香港电话卡 CSL 储值卡激活与保号教程
 ├── site-content.js               # 首页内容配置中心（平台卡片、邀请码、联系方式、悬浮入口）
