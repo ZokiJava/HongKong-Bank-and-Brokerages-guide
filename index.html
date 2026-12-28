@@ -22,6 +22,7 @@
     <meta name="twitter:description" content="香港银行、数字银行与券商开户邀请码返现汇总，附香港电话卡hahaSIM、CSL激活教程。">
     <meta name="twitter:image" content="https://kirinbonus.com/assets/ICON.jpg">
     <meta name="baidu-site-verification" content="codeva-qfWmGZOj68" />
+    <meta name="baidu-site-verification" content="codeva-DZS7cZEDs3" />
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -101,7 +102,8 @@
             { "@type": "ListItem", "position": 10, "name": "恒生银行 (香港) 开户邀请码 FTTJVK", "url": "https://kirinbonus.com/" },
             { "@type": "ListItem", "position": 11, "name": "FSM 丰盈全球 (香港) 开户邀请码 BOBPNQ", "url": "https://kirinbonus.com/" },
             { "@type": "ListItem", "position": 12, "name": "香港电话卡 hahaSIM 激活教程", "url": "https://kirinbonus.com/hahasim.html" },
-            { "@type": "ListItem", "position": 13, "name": "香港电话卡 CSL 储值卡激活教程", "url": "https://kirinbonus.com/cslsim.html" }
+            { "@type": "ListItem", "position": 13, "name": "香港电话卡 CSL 储值卡激活教程", "url": "https://kirinbonus.com/cslsim.html" },
+            { "@type": "ListItem", "position": 14, "name": "KirinBonus 投资计算工具箱（收益·汇率·跨境支付通比价）", "url": "https://tool.kirinbonus.com/" }
         ]
     }
     </script>
@@ -252,6 +254,41 @@
         .float-toggle.off {
             opacity: 0.68;
             color: var(--text-light);
+        }
+
+        .nav-tool-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            border: 1px solid rgba(37, 99, 235, 0.28);
+            background: var(--tag-bg);
+            color: var(--accent-color);
+            border-radius: 999px;
+            padding: 6px 14px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .nav-tool-link svg {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+        }
+
+        .nav-tool-link:hover {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            color: #ffffff;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+        }
+
+        .nav-tool-link .label-mobile {
+            display: none;
         }
 
         /* 主容器 */
@@ -714,6 +751,160 @@
             margin: 0 0 16px;
         }
 
+        /* 投资计算工具箱入口卡片 */
+        .tool-entry-section {
+            margin-top: 40px;
+        }
+
+        .tool-entry-card {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(14, 165, 233, 0.04) 100%), var(--card-bg);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 2px 12px var(--shadow);
+            padding: 24px 26px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        body[data-theme="dark"] .tool-entry-card {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(14, 165, 233, 0.06) 100%), var(--card-bg);
+            border-color: rgba(59, 130, 246, 0.28);
+        }
+
+        .tool-entry-card:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 28px var(--shadow-hover);
+        }
+
+        .tool-entry-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .tool-entry-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            min-width: 0;
+        }
+
+        .tool-entry-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 13px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%);
+            box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+        }
+
+        .tool-entry-icon svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .tool-entry-text {
+            min-width: 0;
+        }
+
+        .tool-entry-title-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .tool-entry-title {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 1.16rem;
+            font-weight: 700;
+            letter-spacing: -0.015em;
+        }
+
+        .tool-domain-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.72rem;
+            font-weight: 600;
+            background: var(--tag-bg);
+            color: var(--tag-text);
+            border: 1px solid rgba(37, 99, 235, 0.18);
+        }
+
+        .tool-entry-desc {
+            margin: 0;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+
+        .tool-entry-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            flex-shrink: 0;
+            height: 42px;
+            padding: 0 20px;
+            border-radius: 999px;
+            background: var(--accent-color);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            white-space: nowrap;
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+            transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+        }
+
+        .tool-entry-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 10px 22px rgba(37, 99, 235, 0.34);
+        }
+
+        .tool-entry-cta svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .tool-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .tool-chip {
+            display: inline-flex;
+            align-items: center;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+        }
+
+        .tool-chip:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            transform: translateY(-1px);
+        }
+
         /* 电话卡教程区块 */
         .sim-section {
             margin-top: 44px;
@@ -969,9 +1160,23 @@
             }
 
             .theme-toggle,
-            .float-toggle {
-                padding: 5px 10px;
-                font-size: 0.74rem;
+            .float-toggle,
+            .nav-tool-link {
+                padding: 5px 9px;
+                font-size: 0.72rem;
+            }
+
+            .nav-tool-link .label-desktop {
+                display: none;
+            }
+
+            .nav-tool-link .label-mobile {
+                display: inline;
+            }
+
+            .nav-tool-link svg {
+                width: 12px;
+                height: 12px;
             }
 
             .container {
@@ -1144,6 +1349,68 @@
                 margin-bottom: 12px;
             }
 
+            .tool-entry-section {
+                margin-top: 24px;
+            }
+
+            .tool-entry-card {
+                padding: 16px 14px;
+                border-radius: 12px;
+            }
+
+            .tool-entry-top {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 14px;
+            }
+
+            .tool-entry-info {
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            .tool-entry-icon {
+                width: 40px;
+                height: 40px;
+                border-radius: 11px;
+            }
+
+            .tool-entry-icon svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .tool-entry-title {
+                font-size: 1rem;
+            }
+
+            .tool-domain-badge {
+                font-size: 0.68rem;
+                padding: 1px 7px;
+            }
+
+            .tool-entry-desc {
+                font-size: 0.78rem;
+                line-height: 1.5;
+            }
+
+            .tool-entry-cta {
+                width: 100%;
+                height: 38px;
+                font-size: 0.84rem;
+            }
+
+            .tool-chips {
+                margin-top: 12px;
+                padding-top: 12px;
+                gap: 6px;
+            }
+
+            .tool-chip {
+                padding: 4px 10px;
+                font-size: 0.72rem;
+            }
+
             .sim-section {
                 margin-top: 28px;
             }
@@ -1266,7 +1533,41 @@
             }
         }
 
+        @media (max-width: 420px) {
+            .site-nav-inner {
+                padding: 8px 10px;
+                gap: 6px;
+            }
+
+            .nav-brand {
+                font-size: 0.8rem;
+                gap: 5px;
+            }
+
+            .nav-brand img {
+                width: 21px;
+                height: 21px;
+            }
+
+            .top-actions {
+                gap: 4px;
+            }
+
+            .theme-toggle,
+            .float-toggle,
+            .nav-tool-link {
+                padding: 4px 8px;
+                font-size: 0.68rem;
+                gap: 3px;
+            }
+        }
+
         @media (max-width: 359px) {
+            .site-nav-inner {
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+
             .container {
                 padding: 16px 8px 56px;
             }
@@ -1291,6 +1592,11 @@
                 <span>KirinBonus.com</span>
             </a>
             <div class="top-actions">
+                <a class="nav-tool-link" href="https://tool.kirinbonus.com/" target="_blank" rel="noopener" aria-label="打开 KirinBonus 投资计算工具箱">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    <span class="label-desktop">投资工具箱</span>
+                    <span class="label-mobile">工具</span>
+                </a>
                 <button class="float-toggle" id="floatToggle" type="button" aria-label="切换悬浮窗显示">👁 流量卡</button>
                 <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换黑暗模式">🌙 深色模式</button>
             </div>
@@ -1298,7 +1604,7 @@
     </nav>
 
     <div class="container">
-        <header id="siteHeader"><h1><a href="https://kirinbonus.com/"><img class="logo" src="assets/ICON.jpg" alt="KirinBonus.com 香港开户指南" title="KirinBonus.com 香港与海外银行券商开户指南"></a>KirinBonus.com 香港开户指南 | 精选海外券商与香港数字银行开户福利</h1><p class="subtitle">汇集香港、澳门银行与数字银行及券商开户渠道、专属邀请码与开户返现奖励办理与激活教程。<span class="highlight">注意！入金前先检查邀请码！</span>更新日期：<span id="updateDate">2026-12-24</span></p><a class="download-btn" onclick="forceDownload('./盈立复星众安蚂蚁平安腾达开户指南.pdf', '盈立复星众安蚂蚁平安腾达开户指南.pdf')"><svg style="width:18px;height:18px;margin-right:6px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>下载指南文档 (PDF)</a></header>
+        <header id="siteHeader"><h1><a href="https://kirinbonus.com/"><img class="logo" src="assets/ICON.jpg" alt="KirinBonus.com 香港开户指南" title="KirinBonus.com 香港与海外银行券商开户指南"></a>KirinBonus.com 香港开户指南 | 精选海外券商与香港数字银行开户福利</h1><p class="subtitle">汇集香港、澳门银行与数字银行及券商开户渠道、专属邀请码与开户返现奖励办理与激活教程。<span class="highlight">注意！入金前先检查邀请码！</span>更新日期：<span id="updateDate">2026-12-28</span></p><a class="download-btn" onclick="forceDownload('./盈立复星众安蚂蚁平安腾达开户指南.pdf', '盈立复星众安蚂蚁平安腾达开户指南.pdf')"><svg style="width:18px;height:18px;margin-right:6px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>下载指南文档 (PDF)</a></header>
 
         <!-- 分类筛选条（仅前端过滤显示，所有卡片始终保留在 DOM 中利于 SEO 抓取） -->
         <div class="filter-bar" id="filterBar" role="tablist" aria-label="按平台类型筛选">
@@ -1310,6 +1616,45 @@
 
         <!-- 平台介绍 / 联系方式等内容由 site-content.js 驱动，并由 scripts/sync_seo_html.mjs 预渲染至下方容器以便搜索引擎直接抓取 -->
         <div class="grid" id="cardsGrid"><div class="card" style="border-top-color:#26a69a;"><div class="card-head"><h2>众安银行 (ZA Bank)</h2><a class="card-download-btn" onclick="forceDownload('https://cdn.zaticdn.com/bank/app/android.apk', '众安银行Kirinchew', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>下载软件</a></div><div class="tags"><div class="tag" style="background:#e0f2f1; color:#00695c;">香港数字银行 | 必开推荐</div><div class="tag" style="background:#ffebee; color:#c62828;">银行</div></div><div class="section-title">✨ 核心优势：</div><ul><li>赴港必开的银行之一</li><li>门槛极低，活动及奖励多</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>持有1,000HKD总结余过夜：<span class="highlight">返 350 HKD</span></li><li>持有10,000HKD股票过夜：<span class="highlight">额外返 200 HKD</span></li><li>填邀请码可额外获 <span class="highlight">30刀 + 1000HKD</span> 奖励</li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="LN7258">LN7258</div><button class="copy-btn" type="button" data-code="LN7258">复制</button></div><a href="./众安银行开户返550HKD共赚1400+HKD活动持续至1月13日.md" target="_blank" rel="noopener noreferrer" class="btn" style="background:#26a69a;">⏬开户指南</a></div><div class="card" style="border-top-color:#1677ff;"><div class="card-head"><h2>澳门蚂蚁银行 (Macau)</h2><a class="card-download-btn" onclick="forceDownload('./澳门蚂蚁银行开户薅800HKD指南.md', '澳门蚂蚁银行开户薅800HKD指南.md', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>开户指南</a></div><div class="tags"><div class="tag" style="background:#e8f0fe; color:#1a56db;">澳门数字银行 | 必开推荐</div><div class="tag" style="background:#ffebee; color:#c62828;">银行</div></div><div class="section-title">✨ 核心优势：</div><ul><li>澳门数字银行，来澳必开，门槛低</li><li>支持<span class="highlight">众安入金</span>，可领阿里巴巴、小米股票奖励</li><li>可以开通澳门版支付宝</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>使用邀请码注册，开户后当月内首次入金 ≥ 3,000港币：<span class="highlight">可返 400 HKD</span></li><li>开户入金完成可领 <span class="highlight">90元现金券 + 2股阿里巴巴，入金持有30天再领 2股小米</span></li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="LPBHNX8S">LPBHNX8S</div><button class="copy-btn" type="button" data-code="LPBHNX8S">复制</button></div><a href="https://render.alipay.com/p/c/180020570000149153/index.html?invite-code=LPBHNX8S&utm_source=antbank_app_share" target="_blank" rel="noopener noreferrer" class="btn" style="background:#1677ff;">专属链接开户→</a></div><div class="card" style="border-top-color:#ff0000;"><div class="card-head"><h2>平安数字银行 (PAOB)</h2><a class="card-download-btn" onclick="forceDownload('https://www.pingandb.com/asset/sdk/PingAnDB_sme_1056_android_prod.apk', '平安数字银行.apk', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>下载软件</a></div><div class="tags"><div class="tag" style="background:#fff3e0; color:#ef6c00;">零门槛 | 高额券包</div><div class="tag" style="background:#ffebee; color:#c62828;">银行</div></div><div class="section-title">✨ 核心优势：</div><ul><li><span class="highlight">完全0门槛</span></li><li>注册即送</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>通过邀请码注册即可：<span class="highlight">返 250 HKD</span></li><li>入金两万港币额外返200HKD</li><li>可以领年化20%定存卷</li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="M4HIX6">M4HIX6</div><button class="copy-btn" type="button" data-code="M4HIX6">复制</button></div><a href="https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202610280001" target="_blank" rel="noopener noreferrer" class="btn" style="background:#ff0000;">专属链接开户➡️</a></div><div class="card" style="border-top-color:#dbf420;"><div class="card-head"><h2>盈立证券香港</h2><a class="card-download-btn" onclick="forceDownload('./盈立证券开户返300HKD.md', '盈立证券开户返300HKD.md', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>开户指南</a></div><div class="tags"><div class="tag" style="background:#ffebee; color:#c62828;">大券商 | 港美股IPO</div><div class="tag" style="background:#ffebee; color:#c62828;">券商</div></div><div class="section-title">✨ 核心优势：</div><ul><li>大型券商，支持免费港美股IPO</li><li>平台费较低</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>首次入金 ≥ 10000HKD：<span class="highlight">可返 300HKD</span></li><li><span class="highlight">平台额外返300HKD+30U</span></li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="vf5xv">vf5xv</div><button class="copy-btn" type="button" data-code="vf5xv">复制</button></div><a href="https://hk.usmartbroker.com/u/1-0200A0xa2w" target="_blank" rel="noopener noreferrer" class="btn" style="background:#ff7043;">专属链接开户→</a></div><div class="card" style="border-top-color:#ff7043;"><div class="card-head"><h2>盈立证券新加坡</h2><a class="card-download-btn" onclick="forceDownload('./盈立证券开户返300HKD.md', '盈立证券开户返300HKD.md', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>开户指南</a></div><div class="tags"><div class="tag" style="background:#ffebee; color:#c62828;">大券商 | 港美日新英股</div><div class="tag" style="background:#ffebee; color:#c62828;">券商</div></div><div class="section-title">✨ 核心优势：</div><ul><li>大型券商，支持交易港、美、日、新、英等市场股票</li><li>无 CRS 要求，使用香港汇丰可免费入金出金</li><li>支持美股打新</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>首次入金 ≥ 16000HKD：<span class="highlight">可返 300 RMB</span></li><li>免费领取 0.02股$特斯拉及36刀券包等奖励</li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="960j">960j</div><button class="copy-btn" type="button" data-code="960j">复制</button></div><a href="https://m.usmartsg66.com/promo/overseas/bonus.html?ICode=960j&langType=1&Id=" target="_blank" rel="noopener noreferrer" class="btn" style="background:#ff7043;">专属链接开户→</a></div><div class="card" style="border-top-color:#ffa600;"><div class="card-head"><h2>腾达证券 (GigaMoney)</h2><a class="card-download-btn" onclick="forceDownload('./腾达证券指南.md', '腾达证券指南.md', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>开户指南</a></div><div class="tags"><div class="tag" style="background:#f3e5f5; color:#6a1b9a;">限时活动！ | 内地IP可开</div><div class="tag" style="background:#ffebee; color:#c62828;">券商</div></div><div class="section-title">✨ 核心优势：</div><ul><li>香港证监会（SFC）持牌机构</li><li>无需赴港，<span class="highlight">内地 IP 环境可直接开户、入金、交易</span></li></ul><div class="section-title">🎁 开户福利（总计最高 960 HKD）：</div><ul><li>首次入金 ≥ 1万HKD 并留存30天：<span class="highlight">返400R</span></li><li>首次入金 ≥ 2万HKD 并留存90天：<span class="highlight">返1股ANT.US</span></li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="XD7NRTBL">XD7NRTBL</div><button class="copy-btn" type="button" data-code="XD7NRTBL">复制</button></div><a href="https://gigamoney.app.wbrks.com/session/login?app_id=winner&org_id=1&account_channel=hk_winner&channel=kol&invite-code=XD7NRTBL" target="_blank" rel="noopener noreferrer" class="btn" style="background:#8e24aa;">专属链接开户→</a></div><div class="card" style="border-top-color:#c0ca33;"><div class="card-head"><h2>复星证券（星财富）</h2><a class="card-download-btn" onclick="forceDownload('./内地可开复星证券开户返350HKD.md', '内地可开复星证券开户返350HKD.md', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>开户指南</a></div><div class="tags"><div class="tag" style="background:#f9fbe7; color:#827717;">港股打新 | 优汇率</div><div class="tag" style="background:#ffebee; color:#c62828;">券商</div></div><div class="section-title">✨ 核心优势：</div><ul><li>支持港股 IPO 免费打新</li><li>换汇汇率极好，方便换成RMB出金</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>首次入金 ≥ 10,000港币且维持三十天：<span class="highlight">可返 400 HKD</span></li><li>完成入金<span class="highlight">可享受一世免佣与实时行情</span></li><li>返现福利无需交易，港卡出金免费</li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="UBETQ9">UBETQ9</div><button class="copy-btn" type="button" data-code="UBETQ9">复制</button></div><a href="https://h5.fotechwealth.com/pages/startAccount.html?channel=030006&aeCode=B2&invitationCode=UBETQ9&langType=zhCn" target="_blank" rel="noopener noreferrer" class="btn" style="background:#c0ca33;">专属链接开户→</a></div><div class="card" style="border-top-color:#058f15;"><div class="card-head"><h2>熊猫速汇 (PandaRemit)</h2></div><div class="tags"><div class="tag" style="background:#f9fbe7; color:#827717;">安全汇款</div><div class="tag" style="background:#ffebee; color:#c62828;">汇款</div></div><div class="section-title">✨ 核心优势：</div><ul><li>首次汇款<span class="highlight">0手续费</span></li><li>换汇汇率超好，方便资金回内地</li><li>新用户享受钻石汇率</li></ul><div class="section-title">🎁 新户福利：</div><ul><li>累计汇款15,000港币：<span class="highlight">返30RMB</span></li></ul><a href="https://p.pandaremit.com/h5ditui/launchIndex?invtCode=77934929&area=HKG&type=ditui" target="_blank" rel="noopener noreferrer" class="btn" style="background:#48bd31;">专属链接开户→</a></div><div class="card" style="border-top-color:#c81139;"><div class="card-head"><h2>汇丰银行(HSBC香港)</h2></div><div class="tags"><div class="tag" style="background:#f9fbe7; color:#827717;">实体传统银行</div><div class="tag" style="background:#ffebee; color:#db223e;">银行</div></div><div class="section-title">✨ 核心优势：</div><ul><li><span class="highlight">汇丰银行是香港本地大型实体银行</span></li><li>有实体银行卡 海外免费提现</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>开户后3w港币维持6个月：<span class="highlight">返200HKD</span></li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="VEXWQN">VEXWQN</div><button class="copy-btn" type="button" data-code="VEXWQN">复制</button></div></div><div class="card" style="border-top-color:#0da428;"><div class="card-head"><h2>恒生银行(香港)</h2></div><div class="tags"><div class="tag" style="background:#f9fbe7; color:#827717;">实体传统银行</div><div class="tag" style="background:#ffebee; color:#db223e;">银行</div></div><div class="section-title">✨ 核心优势：</div><ul><li><span class="highlight">恒生银行是香港本地大型实体银行</span></li><li>有实体银行卡 支持海外免费提现 共享汇丰网络</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>开户后1w港币维持4个月：<span class="highlight">返100HKD</span></li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="FTTJVK">FTTJVK</div><button class="copy-btn" type="button" data-code="FTTJVK">复制</button></div></div><div class="card" style="border-top-color:#be3c25;"><div class="card-head"><h2>FSM丰盈全球(香港)</h2><a class="card-download-btn" onclick="forceDownload('./内地可开复星证券开户返350HKD.md', '内地可开复星证券开户返350HKD.md', this)"><svg style="width:16px;height:16px;margin-right:5px;vertical-align:-2px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></svg>开户指南</a></div><div class="tags"><div class="tag" style="background:#f9fbe7; color:#827717;">港股0手续费</div><div class="tag" style="background:#ffebee; color:#c62828;">券商</div></div><div class="section-title">✨ 核心优势：</div><ul><li><span class="highlight">港股交易0平台费0手续费</span></li><li>换汇汇率较好，方便换成USD</li></ul><div class="section-title">🎁 开户福利：</div><ul><li>1个月基金免认购费</li><li>2个月美股免佣</li><li>3个月国债免认购费</li></ul><div class="section-title invite-title">🔑 专属邀请码：</div><div class="code-row"><div class="code-box" data-code="BOBPNQ">BOBPNQ</div><button class="copy-btn" type="button" data-code="BOBPNQ">复制</button></div><a href="https://www.fsmglobal.hk/account-opening" target="_blank" rel="noopener noreferrer" class="btn" style="background:#e04432;">专属链接开户→</a></div></div>
+
+        <section class="tool-entry-section" aria-labelledby="toolEntryTitle">
+            <div class="tool-entry-card">
+                <div class="tool-entry-top">
+                    <div class="tool-entry-info">
+                        <div class="tool-entry-icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none">
+                                <path d="M14 44L26 32L35 39L49 21" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M39 21H49V31" stroke="#FCD34D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="14" cy="44" r="3.5" fill="#FFFFFF"/>
+                                <circle cx="26" cy="32" r="3.2" fill="#FFFFFF"/>
+                                <circle cx="35" cy="39" r="3.2" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div class="tool-entry-text">
+                            <div class="tool-entry-title-row">
+                                <h2 id="toolEntryTitle" class="tool-entry-title">KirinBonus 投资计算工具箱</h2>
+                                <span class="tool-domain-badge">tool.kirinbonus.com</span>
+                            </div>
+                            <p class="tool-entry-desc">免费无需登录，覆盖港澳银行定存、海外券商与多币种理财测算。</p>
+                        </div>
+                    </div>
+                    <a class="tool-entry-cta" href="https://tool.kirinbonus.com/" target="_blank" rel="noopener">
+                        打开工具箱
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><polyline points="7 7 17 7 17 17"/></svg>
+                    </a>
+                </div>
+                <div class="tool-chips" aria-label="快捷直达具体工具">
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=yield" target="_blank" rel="noopener">本金收益</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=payconnect" target="_blank" rel="noopener">跨境支付通比价</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=fx" target="_blank" rel="noopener">实时汇率换算</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=bonus" target="_blank" rel="noopener">加息券 / 迎新</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=dca" target="_blank" rel="noopener">定投复利</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=goal" target="_blank" rel="noopener">目标反推</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=compare" target="_blank" rel="noopener">跨币种对比</a>
+                    <a class="tool-chip" href="https://tool.kirinbonus.com/?tool=dividend" target="_blank" rel="noopener">真实年化 / 股息</a>
+                </div>
+            </div>
+        </section>
 
         <section class="sim-section" aria-labelledby="simSectionTitle">
             <h2 id="simSectionTitle" class="block-heading">📱 香港电话卡注册香港银行券商</h2>
