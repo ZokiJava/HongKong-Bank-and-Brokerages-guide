@@ -106,7 +106,7 @@
     }
     </script>
     <link rel="icon" type="image/jpeg" href="assets/ICON.jpg">
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css?v=20261228">
 </head>
 
 <body>
@@ -234,8 +234,15 @@
     </div>
 
     <!-- 脚本区 -->
-    <script src="site-content.js"></script>
+    <script src="site-content.js?v=20261228"></script>
     <script>
+        // 兜底确保所有邀请码标题都带 .invite-title（兼容旧版浏览器或缓存的 site-content.js）
+        document.querySelectorAll('#cardsGrid .code-row').forEach(function (row) {
+            var prev = row.previousElementSibling;
+            if (prev && prev.classList.contains('section-title')) {
+                prev.classList.add('invite-title');
+            }
+        });
         function applyTheme(theme) {
             const isDark = theme === 'dark';
             document.body.setAttribute('data-theme', isDark ? 'dark' : 'light');
