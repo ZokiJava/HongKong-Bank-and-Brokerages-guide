@@ -64,7 +64,7 @@
                     ]
                 }
             ],
-            inviteCode: 'LN7258',
+            inviteCode: 'UW66B6',
             download: {
                 text: '下载软件',
                 file: 'https://cdn.zaticdn.com/bank/app/android.apk',
