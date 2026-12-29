@@ -141,7 +141,7 @@
             inviteCode: 'M4HIX6',
             register: {
                 text: '专属链接开户➡️',
-                url: 'https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202610280001',
+                url: 'https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202611300001',
                 background: '#ff0000'
             },
             download: {

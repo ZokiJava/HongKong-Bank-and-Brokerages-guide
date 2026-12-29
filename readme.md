@@ -71,14 +71,14 @@ bankguide/
 
 ## 🛠️ 日常维护与使用说明
 
-### 1. 修改首页活动 / 邀请码
-只需编辑 [`site-content.js`](site-content.js) 中的 `window.SITE_CONTENT`，然后执行以下命令同步预渲染 SEO 静态 HTML 并更新 `sitemap.xml` 日期：
+### 1. 修改首页活动 / 邀请码 / 样式
+只需编辑 [`site-content.js`](site-content.js)（或 `index.css` / `assets/最新返利活动.png`），然后执行以下命令同步预渲染 SEO 静态 HTML、自动递增版本号（触发访客浏览器强制拉取最新页面）并更新 `sitemap.xml` 日期：
 
 ```bash
-node scripts/sync_seo_html.mjs --update-sitemap
+node scripts/sync_seo_html.mjs --bump-version --update-sitemap
 ```
 
-> 建议每次修改 `site-content.js` 后都运行一次该命令，再提交并推送至 EdgeOne 部署。
+> 每次上线新内容建议都带上 `--bump-version`：它会同步更新 `version.json`、`SITE_VERSION` 及各静态资源的 `?v=` 参数。老访客即使本地缓存了旧版 HTML/CSS/JS，打开页面时也会自动检测 `version.json` 并执行一次强制刷新（页面底部也提供「强制刷新缓存」按钮）。
 
 ### 2. 图片水印说明（两种模式任选）
 

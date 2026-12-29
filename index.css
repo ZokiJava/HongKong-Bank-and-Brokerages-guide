@@ -960,12 +960,61 @@ body[data-theme="dark"] .tool-entry-card {
 }
 
 .site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
     text-align: center;
     color: var(--text-light);
     font-size: 0.82rem;
     margin-top: 32px;
     padding-top: 16px;
     border-top: 1px solid var(--border-color);
+}
+
+.footer-refresh-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: var(--card-bg);
+    color: var(--text-light);
+    font-size: 0.78rem;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.footer-refresh-btn:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.footer-refresh-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.footer-refresh-btn svg {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+}
+
+@keyframes kb-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.footer-refresh-btn.is-refreshing svg {
+    animation: kb-spin 0.8s linear infinite;
 }
 
 /* 悬浮快捷栏 */

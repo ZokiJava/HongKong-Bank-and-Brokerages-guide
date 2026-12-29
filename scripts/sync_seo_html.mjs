@@ -8,6 +8,7 @@
  * 用法：
  *   node scripts/sync_seo_html.mjs
  *   node scripts/sync_seo_html.mjs --update-sitemap
+ *   node scripts/sync_seo_html.mjs --bump-version --update-sitemap
  */
 
 import fs from 'node:fs';
@@ -22,6 +23,7 @@ const ROOT = path.resolve(__dirname, '..');
 const siteContentPath = path.join(ROOT, 'site-content.js');
 const indexPath = path.join(ROOT, 'index.html');
 const sitemapPath = path.join(ROOT, 'sitemap.xml');
+const versionPath = path.join(ROOT, 'version.json');
 
 function loadSiteContent() {
   const code = fs.readFileSync(siteContentPath, 'utf8');
@@ -158,10 +160,14 @@ function replaceContainer(html, tag, id, inner) {
   throw new Error(`未能找到 <${tag} id="${id}"> 的闭合标签 </${tag}>`);
 }
 
-function updateSitemapToday() {
+function getTodayUtc8() {
   const now = new Date();
   const utc8 = new Date(now.getTime() + 8 * 60 * 60 * 1000);
-  const today = utc8.toISOString().slice(0, 10);
+  return utc8.toISOString().slice(0, 10);
+}
+
+function updateSitemapToday() {
+  const today = getTodayUtc8();
   let xml = fs.readFileSync(sitemapPath, 'utf8');
   xml = xml.replace(
     /(<loc>https:\/\/kirinbonus\.com\/<\/loc>\s*<lastmod>)\d{4}-\d{2}-\d{2}(<\/lastmod>)/,
@@ -171,6 +177,35 @@ function updateSitemapToday() {
   console.log(`Updated sitemap.xml homepage lastmod -> ${today}`);
 }
 
+function bumpVersion(html) {
+  const today = getTodayUtc8();
+  const compactDate = today.replace(/-/g, '');
+  let seq = 1;
+  if (fs.existsSync(versionPath)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(versionPath, 'utf8'));
+      const m = /^(\d{8})-(\d+)$/.exec(prev.version || '');
+      if (m && m[1] === compactDate) {
+        seq = Number(m[2]) + 1;
+      }
+    } catch { }
+  }
+  const nextVersion = `${compactDate}-${seq}`;
+  fs.writeFileSync(
+    versionPath,
+    JSON.stringify({ version: nextVersion, updatedAt: today }, null, 2) + '\n',
+    'utf8'
+  );
+
+  let updated = html;
+  updated = updated.replace(/(const SITE_VERSION = ')[^']+(';)/, `$1${nextVersion}$2`);
+  updated = updated.replace(/(href="index\.css\?v=)[^"]+(")/, `$1${nextVersion}$2`);
+  updated = updated.replace(/(src="site-content\.js\?v=)[^"]+(")/, `$1${nextVersion}$2`);
+  updated = updated.replace(/(最新返利活动\.png\?v=)[^'"]+(['"])/g, `$1${nextVersion}$2`);
+  console.log(`Bumped version.json & index.html ?v= -> ${nextVersion}`);
+  return updated;
+}
+
 const content = loadSiteContent();
 let indexHtml = fs.readFileSync(indexPath, 'utf8');
 
@@ -178,6 +213,10 @@ indexHtml = replaceContainer(indexHtml, 'header', 'siteHeader', renderHeader(con
 indexHtml = replaceContainer(indexHtml, 'div', 'cardsGrid', renderCards(content));
 indexHtml = replaceContainer(indexHtml, 'div', 'contactSection', renderContact(content));
 indexHtml = replaceContainer(indexHtml, 'div', 'floatingStack', renderFloating(content));
+
+if (process.argv.includes('--bump-version')) {
+  indexHtml = bumpVersion(indexHtml);
+}
 
 fs.writeFileSync(indexPath, indexHtml, 'utf8');
 console.log(`Pre-rendered ${content.cards.length} platform cards into index.html`);
