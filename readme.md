@@ -35,11 +35,16 @@ bankguide/
 ├── hahasim.html                  # 香港电话卡 hahaSIM 激活与保号教程
 ├── cslsim.html                   # 香港电话卡 CSL 储值卡激活与保号教程
 ├── site-content.js               # 首页内容配置中心（平台卡片、邀请码、联系方式、悬浮入口）
+├── activity-data.js              # 由 Excel 自动生成的实时返利表格数据
 ├── common.css                    # 教程页公共样式
+├── version.json                  # 站点版本号清单（触发本地缓存自动强刷）
+├── edgeone.json                  # EdgeOne Pages 缓存头配置
 ├── robots.txt                    # 搜索引擎爬虫规则与 sitemap 地址
 ├── sitemap.xml                   # 站点地图
-├── assets/                       # 图片与图标资源（含 最新返利活动.png、ICON.jpg 等）
+├── 麒麟仔活动汇总_返现明细.xlsx   # 每月返利活动数据源表格
+├── assets/                       # 图片与图标资源（含自动生成的 最新返利活动.png 等）
 ├── scripts/
+│   ├── sync_excel.py             # 读取 Excel 自动生成 activity-data.js 与 最新返利活动.png
 │   ├── sync_seo_html.mjs         # 将 site-content.js 预渲染为静态 HTML 写入 index.html
 │   └── add_watermark.py          # 可选：离线/构建阶段给图片批量叠加水印的 Python 脚本
 └── readme.md                     # 本说明文档
@@ -71,7 +76,19 @@ bankguide/
 
 ## 🛠️ 日常维护与使用说明
 
-### 1. 修改首页活动 / 邀请码 / 样式
+### 1. 每月更新返利表格与一览图（推荐一键同步）
+修改 [`麒麟仔活动汇总_返现明细.xlsx`](麒麟仔活动汇总_返现明细.xlsx) 后执行：
+
+```bash
+python scripts/sync_excel.py --sync-site
+```
+
+该命令会自动完成：
+1. 生成 `activity-data.js`（供首页弹窗「实时表格」直接渲染，支持一键复制邀请码与平铺水印）；
+2. 生成高清 `assets/最新返利活动.png`（供弹窗「一览图 / 下载」展示并由前端自动叠加水印）；
+3. 自动调用 `node scripts/sync_seo_html.mjs --bump-version --update-sitemap` 同步预渲染 HTML、递增版本号与更新 `sitemap.xml`。
+
+### 2. 修改首页活动卡片 / 邀请码 / 样式
 只需编辑 [`site-content.js`](site-content.js)（或 `index.css` / `assets/最新返利活动.png`），然后执行以下命令同步预渲染 SEO 静态 HTML、自动递增版本号（触发访客浏览器强制拉取最新页面）并更新 `sitemap.xml` 日期：
 
 ```bash

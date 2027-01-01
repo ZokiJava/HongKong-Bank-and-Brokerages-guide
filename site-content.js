@@ -28,7 +28,7 @@
             logoTitle: 'KirinBonus.com 香港与海外银行券商开户指南',
             heading: 'KirinBonus.com 香港开户指南 | 精选海外券商与香港数字银行开户福利',
             subtitle: '汇集香港、澳门银行与数字银行及券商开户渠道、专属邀请码与开户返现奖励办理与激活教程。<span class="highlight">注意！入金前先检查邀请码！</span>更新日期：',
-            updateDate: '2026-12-28'   // 页面加载后会自动刷新为当天日期
+            updateDate: '2027-01-01'   // 页面加载后会自动刷新为当天日期
         },
 
         /* ---------- 下载按钮 ---------- */
@@ -57,10 +57,9 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '持有1,000HKD总结余过夜：<span class="highlight">返 350 HKD</span>',
-                        '持有10,000HKD股票过夜：<span class="highlight">额外返 200 HKD</span>',
-                        '填邀请码可额外获 <span class="highlight">30刀 + 1000HKD</span> 奖励'
-
+                        '持有1,000HKD总结余过夜：<span class="highlight">返 280 RMB</span>',
+                        '持有10,000HKD股票14天：<span class="highlight">额外返 170 RMB</span>',
+                        '填邀请码可额外获 <span class="highlight">30刀 + 160HKD</span> 奖励'
                     ]
                 }
             ],
@@ -97,8 +96,8 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '使用邀请码注册，开户后当月内首次入金 ≥ 3,000港币：<span class="highlight">可返 400 HKD</span>',
-                        '开户入金完成可领 <span class="highlight">90元现金券 + 2股阿里巴巴，入金持有30天再领 2股小米</span>',
+                        '首次入金 ≥ 3,000港币留存5天：<span class="highlight">可返 340 RMB</span>',
+                        '开户入金完成可领 <span class="highlight">2股阿里巴巴，持有30天再领 2股小米</span>'
                     ]
                 }
             ],
@@ -132,8 +131,8 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '通过邀请码注册即可：<span class="highlight">返 250 HKD</span>',
-                        '入金两万港币额外返200HKD',
+                        '通过邀请码注册即可：<span class="highlight">返 200 RMB</span>',
+                        '入金两万港币额外返100HKD',
                         '可以领年化20%定存卷'
                     ]
                 }
@@ -141,7 +140,7 @@
             inviteCode: 'M4HIX6',
             register: {
                 text: '专属链接开户➡️',
-                url: 'https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202611300001',
+                url: 'https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=M4HIX6&activityCode=A202612310001',
                 background: '#ff0000'
             },
             download: {
@@ -169,7 +168,7 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '首次入金 ≥ 10000HKD：<span class="highlight">可返 300HKD</span>',
+                        '首次入金 ≥ 10000HKD：<span class="highlight">可返 300RMB</span>',
                         '<span class="highlight">平台额外返300HKD+30U</span>'
                     ]
                 }
@@ -205,8 +204,8 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '首次入金 ≥ 16000HKD：<span class="highlight">可返 300 RMB</span>',
-                        '免费领取 0.02股$特斯拉及36刀券包等奖励'
+                        '首次入金 ≥ 16000HKD：<span class="highlight">可返 280 RMB</span>',
+                        '免费领取 10刀特斯拉及36刀券包等奖励'
                     ]
                 }
             ],
@@ -222,7 +221,7 @@
                 fileName: '盈立证券开户返300HKD.md'
             }
         },
-        
+
         {
             name: '腾达证券 (GigaMoney)',
             borderColor: '#ffa600',
@@ -240,10 +239,10 @@
                     ]
                 },
                 {
-                    title: '🎁 开户福利（总计最高 960 HKD）：',
+                    title: '🎁 开户福利（总计最高 2158 HKD）：',
                     items: [
                         '首次入金 ≥ 1万HKD 并留存30天：<span class="highlight">返400R</span>',
-                        '首次入金 ≥ 2万HKD 并留存90天：<span class="highlight">返1股ANT.US</span>',
+                        '首次入金 ≥ 2万HKD 并留存90天：<span class="highlight">返88U英伟达股票</span>'
                     ]
                 }
             ],
@@ -277,7 +276,7 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '首次入金 ≥ 10,000港币且维持三十天：<span class="highlight">可返 400 HKD</span>',
+                        '首次入金 ≥ 10,000港币留存3天：<span class="highlight">可返 350 RMB</span>',
                         '完成入金<span class="highlight">可享受一世免佣与实时行情</span>',
                         '返现福利无需交易，港卡出金免费'
                     ]
@@ -314,7 +313,7 @@
                 {
                     title: '🎁 新户福利：',
                     items: [
-                        '累计汇款15,000港币：<span class="highlight">返30RMB</span>',                                         
+                        '累计汇款15,000港币：<span class="highlight">返30RMB</span>'
                     ]
                 }
             ],
@@ -349,7 +348,7 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '开户后3w港币维持6个月：<span class="highlight">返200HKD</span>',                      
+                        '开户后3w港币维持6个月：<span class="highlight">返200HKD</span>'
                     ]
                 }
             ],
@@ -373,7 +372,7 @@
                 {
                     title: '🎁 开户福利：',
                     items: [
-                        '开户后1w港币维持4个月：<span class="highlight">返100HKD</span>',                      
+                        '开户后1w港币维持4个月：<span class="highlight">返100HKD</span>'
                     ]
                 }
             ],
@@ -389,7 +388,7 @@
             //     fileName: '内地可开复星证券开户返350HKD.md'
             // }
         },
-        
+
         {
             name: 'FSM丰盈全球(香港)',
             borderColor: '#be3c25',
@@ -411,7 +410,7 @@
                         '1个月基金免认购费',
                         '2个月美股免佣',
                         '3个月国债免认购费',
-                        
+
                     ]
                 }
             ],

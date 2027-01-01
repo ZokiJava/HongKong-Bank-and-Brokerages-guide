@@ -201,6 +201,7 @@ function bumpVersion(html) {
   updated = updated.replace(/(const SITE_VERSION = ')[^']+(';)/, `$1${nextVersion}$2`);
   updated = updated.replace(/(href="index\.css\?v=)[^"]+(")/, `$1${nextVersion}$2`);
   updated = updated.replace(/(src="site-content\.js\?v=)[^"]+(")/, `$1${nextVersion}$2`);
+  updated = updated.replace(/(src="activity-data\.js\?v=)[^"]+(")/, `$1${nextVersion}$2`);
   updated = updated.replace(/(最新返利活动\.png\?v=)[^'"]+(['"])/g, `$1${nextVersion}$2`);
   console.log(`Bumped version.json & index.html ?v= -> ${nextVersion}`);
   return updated;
