@@ -276,7 +276,8 @@ def render_table_png(headers: list[str], rows: list[list[str]], out_path: Path, 
                 align = "center"
             elif c_idx == 2:
                 use_font = font_code
-                text_color = "#1d4ed8" if lines != ["联系主包获取"] else "#475569"
+                is_placeholder = lines[0] in {"联系主包获取", "链接注册"}
+                text_color = "#475569" if is_placeholder else "#1d4ed8"
                 align = "center"
             elif c_idx in (4, 6):
                 use_font = font_body_bold
